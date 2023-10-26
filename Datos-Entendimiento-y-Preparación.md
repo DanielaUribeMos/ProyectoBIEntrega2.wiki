@@ -1,0 +1,1 @@
+[Datos entendimiento y preparación](https://github.com/DanielaUribeMos/ProyectoBIEntrega2/blob/main/entendimiento.csv)
