@@ -1,1 +1,1 @@
-(Notebook)[https://github.com/DanielaUribeMos/ProyectoBIEntrega2/blob/main/Proyecto1.ipynb]
+[Notebook](https://github.com/DanielaUribeMos/ProyectoBIEntrega2/blob/main/Proyecto1.ipynb)
